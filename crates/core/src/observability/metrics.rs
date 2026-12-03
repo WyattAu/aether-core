@@ -156,20 +156,15 @@ impl MetricsCollector {
         }
     }
 
-    /// Calculate percentile from samples
+    /// Calculate percentile from samples (nearest-rank via algo-stream)
     fn percentile(&self, samples: &RwLock<Vec<u64>>, p: f64) -> u64 {
         if let Ok(samples) = samples.read() {
-            if samples.is_empty() {
-                return 0;
-            }
-
             let mut sorted = samples.clone();
             sorted.sort_unstable();
 
-            let idx = ((sorted.len() as f64) * p) as usize;
-            let idx = idx.min(sorted.len() - 1);
-
-            sorted[idx]
+            algo_stream::nearest_rank_fraction(&sorted, p)
+                .copied()
+                .unwrap_or(0)
         } else {
             0
         }

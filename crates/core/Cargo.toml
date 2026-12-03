@@ -24,6 +24,7 @@ wasi-preview2 = []
 
 [dependencies]
 tokio = { workspace = true, features = ["fs", "sync", "time", "macros", "rt", "rt-multi-thread", "io-util", "net", "process", "signal"] }
+algo-stream = { workspace = true }
 monoio = { workspace = true, optional = true, features = ["mkdirat", "renameat", "unlinkat"] }
 wasmtime = { workspace = true, optional = true, features = ["component-model"] }
 wasmtime-wasi = { workspace = true, optional = true }

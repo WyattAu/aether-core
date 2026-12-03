@@ -121,6 +121,7 @@ name = "aether-core"
 version = "2.0.0"
 dependencies = [
  "actor-kit",
+ "algo-stream",
  "async-stream",
  "async-trait",
  "axum 0.7.9",
@@ -263,6 +264,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ddd31a130427c27518df266943a5308ed92d4b226cc639f5a8f1002816174301"
 dependencies = [
  "memchr",
+]
+
+[[package]]
+name = "algo-stream"
+version = "0.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3271977e5257d743d9311d087156386ce54dd139bbad8f025088a8d476f7ddf1"
+dependencies = [
+ "libm",
 ]
 
 [[package]]
