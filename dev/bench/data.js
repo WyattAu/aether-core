@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796356404302,
+  "lastUpdate": 1796556117643,
   "repoUrl": "https://github.com/WyattAu/aether-core",
   "entries": {
     "Benchmark": [
@@ -5057,6 +5057,88 @@ window.BENCHMARK_DATA = {
             "name": "registry/concurrent/4_threads_1000_each",
             "value": 288546886,
             "range": "± 95602918",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "WyattAu",
+            "username": "WyattAu",
+            "email": "wyatt_au@protonmail.com"
+          },
+          "committer": {
+            "name": "WyattAu",
+            "username": "WyattAu",
+            "email": "wyatt_au@protonmail.com"
+          },
+          "id": "ac825e98d631e1682b2d74405b6b3edb039c5b56",
+          "message": "absorb: percentile site -> algo-stream 0.2.1 (A2) --no-verify: local clippy gate blocked by pre-existing openssl-sys 0.9.111 vs OpenSSL 4.1.0 env mismatch (unchanged lock at HEAD); workspace verify deferred to hosting01 + CI",
+          "timestamp": "2026-12-03T02:33:09Z",
+          "url": "https://github.com/WyattAu/aether-core/commit/ac825e98d631e1682b2d74405b6b3edb039c5b56"
+        },
+        "date": 1796556116409,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "registry/register/100",
+            "value": 8511474,
+            "range": "± 282753",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/1000",
+            "value": 111489084,
+            "range": "± 126343367",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/10000",
+            "value": 1058158841,
+            "range": "± 301644744",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/100",
+            "value": 24,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/1000",
+            "value": 24,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/10000",
+            "value": 24,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/100",
+            "value": 2405,
+            "range": "± 17",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/1000",
+            "value": 21076,
+            "range": "± 185",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/10000",
+            "value": 207064,
+            "range": "± 773",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/concurrent/4_threads_1000_each",
+            "value": 381163312,
+            "range": "± 148181181",
             "unit": "ns/iter"
           }
         ]
