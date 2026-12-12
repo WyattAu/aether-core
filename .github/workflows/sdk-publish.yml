@@ -38,6 +38,7 @@ jobs:
   publish-javascript:
     name: Publish JavaScript SDK to npm
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: ${{ github.event_name == 'release' || inputs.sdk == 'all' || inputs.sdk == 'javascript' }}
     defaults:
       run:
@@ -85,6 +86,7 @@ jobs:
   publish-python:
     name: Publish Python SDK to PyPI
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: ${{ github.event_name == 'release' || inputs.sdk == 'all' || inputs.sdk == 'python' }}
     defaults:
       run:
@@ -126,6 +128,7 @@ jobs:
   verify-go:
     name: Verify Go SDK
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: ${{ github.event_name == 'release' || inputs.sdk == 'all' || inputs.sdk == 'go' }}
     defaults:
       run:
@@ -161,6 +164,7 @@ jobs:
     name: SDK Publish Summary
     needs: [publish-javascript, publish-python, verify-go]
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: always()
     steps:
       - name: Summary

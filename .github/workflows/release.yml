@@ -23,6 +23,7 @@ jobs:
   validate:
     name: Validate Release
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     outputs:
       version: ${{ steps.version.outputs.version }}
       prerelease: ${{ steps.version.outputs.prerelease }}
@@ -55,6 +56,7 @@ jobs:
     name: Build ${{ matrix.target }}
     needs: validate
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
     strategy:
       matrix:
         include:
@@ -120,6 +122,7 @@ jobs:
     name: Build WASM Examples
     needs: validate
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -155,6 +158,7 @@ jobs:
     name: Generate Changelog
     needs: validate
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     outputs:
       changelog: ${{ steps.changelog.outputs.changelog }}
     steps:
@@ -187,6 +191,7 @@ jobs:
   publish-crate:
     name: Publish to crates.io
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     needs: [validate, build]
     if: needs.validate.outputs.prerelease == 'false'
     steps:
@@ -218,6 +223,9 @@ jobs:
     name: Create Release
     needs: [validate, build, build-wasm, generate-changelog]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -274,6 +282,7 @@ jobs:
     name: Notify
     needs: release
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: always()
     steps:
       - name: Send notification

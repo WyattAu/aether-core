@@ -28,6 +28,11 @@ jobs:
   build:
     name: Build Container
     runs-on: ubuntu-latest
+    permissions:
+      attestations: write
+      id-token: write
+      contents: read
+    timeout-minutes: 60
     outputs:
       tags: ${{ steps.meta.outputs.tags }}
       digest: ${{ steps.build.outputs.digest }}
@@ -91,6 +96,7 @@ jobs:
   scan:
     name: Security Scan
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     needs: build
     if: github.event_name != 'pull_request'
     steps:
@@ -128,6 +134,10 @@ jobs:
   test:
     name: Integration Test
     runs-on: ubuntu-latest
+    permissions:
+      packages: write
+      contents: read
+    timeout-minutes: 30
     needs: build
     if: github.event_name != 'pull_request'
     steps:
@@ -175,6 +185,7 @@ jobs:
     name: Container Summary
     needs: [build, scan, test]
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     if: always()
     steps:
       - name: Generate summary
