@@ -23,52 +23,15 @@ env:
   FDB_VERSION: "7.3.27"
 
 jobs:
-  check:
-    name: Check
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          persist-credentials: false
-
-      - name: Install Rust
-        uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec
-        with:
-          toolchain: nightly-2026-03-01
-          components: clippy, rustfmt
-          targets: wasm32-wasip1
-
-      - name: Cache cargo registry
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
-        with:
-          path: |
-            ~/.cargo/registry
-            ~/.cargo/git
-            target
-          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-cargo-
-
-      - name: Check formatting
-        run: cargo fmt --all -- --check
-
-      - name: Clippy
-        run: cargo clippy --workspace --all-features -- -D warnings
-
-      - name: Check
-        run: cargo check --workspace --all-features
-
-      - name: No stubs
-        run: |
-          ! grep -rn 'generate_mock\|SimulatedLogStreamer\|todo!()' crates/
-          echo "No stubs found"
+  gate:
+    # CI-CORE C1: fmt/clippy/check from the shared kit (was the `check` job).
+    uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@kit-v1
 
   test:
     name: Test
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    needs: check
+    needs: gate
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -116,7 +79,7 @@ jobs:
     name: Code Coverage
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    needs: check
+    needs: gate
     permissions:
       contents: read
       issues: write
@@ -188,7 +151,7 @@ jobs:
     name: Security Audit
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    needs: check
+    needs: gate
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -232,7 +195,7 @@ jobs:
     name: Documentation
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    needs: check
+    needs: gate
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -305,7 +268,7 @@ jobs:
     name: FDB Integration Tests
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    needs: check
+    needs: gate
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
