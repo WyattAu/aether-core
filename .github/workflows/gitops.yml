@@ -35,9 +35,11 @@ jobs:
       - name: Setup Helm
         uses: azure/setup-helm@9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310
       - name: Configure kubeconfig
+        env:
+          KUBECONFIG: ${{ secrets.KUBECONFIG }}
         run: |
           mkdir -p $HOME/.kube
-          echo "${{ secrets.KUBECONFIG }}" | base64 -d > $HOME/.kube/config
+          echo "${KUBECONFIG}" | base64 -d > $HOME/.kube/config
           chmod 600 $HOME/.kube/config
       - name: Deploy with Helm
         run: |
