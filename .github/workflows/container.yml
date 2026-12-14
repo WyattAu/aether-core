@@ -32,6 +32,7 @@ jobs:
       attestations: write
       id-token: write
       contents: read
+      packages: write
     timeout-minutes: 60
     outputs:
       tags: ${{ steps.meta.outputs.tags }}
