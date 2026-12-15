@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797272397927,
+  "lastUpdate": 1797371806337,
   "repoUrl": "https://github.com/WyattAu/aether-core",
   "entries": {
     "Benchmark": [
@@ -5963,6 +5963,90 @@ window.BENCHMARK_DATA = {
             "name": "registry/concurrent/4_threads_1000_each",
             "value": 302346727,
             "range": "± 126341029",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wyatt_au@protonmail.com",
+            "name": "WyattAu",
+            "username": "WyattAu"
+          },
+          "committer": {
+            "email": "wyatt_au@protonmail.com",
+            "name": "WyattAu",
+            "username": "WyattAu"
+          },
+          "distinct": true,
+          "id": "29f19c93a7ba20077e8cc807c7cc5a9752c45d44",
+          "message": "deps: Renovate replaces Dependabot (ADR-0035 rollout)",
+          "timestamp": "2026-12-15T21:50:26Z",
+          "tree_id": "722d3fec0b62874451709e6416b48d8d246a1d73",
+          "url": "https://github.com/WyattAu/aether-core/commit/29f19c93a7ba20077e8cc807c7cc5a9752c45d44"
+        },
+        "date": 1797371805096,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "registry/register/100",
+            "value": 6024156,
+            "range": "± 100576",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/1000",
+            "value": 176899232,
+            "range": "± 2757116",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/10000",
+            "value": 986637500,
+            "range": "± 148573174",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/100",
+            "value": 25,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/1000",
+            "value": 25,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/10000",
+            "value": 25,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/100",
+            "value": 2637,
+            "range": "± 4",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/1000",
+            "value": 21302,
+            "range": "± 239",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/10000",
+            "value": 205425,
+            "range": "± 541",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/concurrent/4_threads_1000_each",
+            "value": 232139407,
+            "range": "± 32503048",
             "unit": "ns/iter"
           }
         ]
