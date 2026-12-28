@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798449490618,
+  "lastUpdate": 1798454613077,
   "repoUrl": "https://github.com/WyattAu/aether-core",
   "entries": {
     "Benchmark": [
@@ -7281,6 +7281,88 @@ window.BENCHMARK_DATA = {
             "name": "registry/concurrent/4_threads_1000_each",
             "value": 271045196,
             "range": "± 112121875",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "WyattAu",
+            "username": "WyattAu",
+            "email": "wyatt_au@protonmail.com"
+          },
+          "committer": {
+            "name": "WyattAu",
+            "username": "WyattAu",
+            "email": "wyatt_au@protonmail.com"
+          },
+          "id": "44eee5a93b6770b788b8108155fbd9094db06138",
+          "message": "feat: reqwest 0.13 wave + axum 0.8 route capture syntax (:param -> {param}); ws needless-borrow fix; README block refresh — full suite green incl. fdb-backed tests",
+          "timestamp": "2026-12-28T09:04:51Z",
+          "url": "https://github.com/WyattAu/aether-core/commit/44eee5a93b6770b788b8108155fbd9094db06138"
+        },
+        "date": 1798454612047,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "registry/register/100",
+            "value": 3807053,
+            "range": "± 210754",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/1000",
+            "value": 59709908,
+            "range": "± 100877405",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/10000",
+            "value": 643341012,
+            "range": "± 254674649",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/100",
+            "value": 18,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/1000",
+            "value": 18,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/10000",
+            "value": 18,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/100",
+            "value": 2192,
+            "range": "± 11",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/1000",
+            "value": 18634,
+            "range": "± 73",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/10000",
+            "value": 222979,
+            "range": "± 1605",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/concurrent/4_threads_1000_each",
+            "value": 401830596,
+            "range": "± 137450131",
             "unit": "ns/iter"
           }
         ]
