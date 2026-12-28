@@ -31,7 +31,7 @@ ctrlc = "3.4"
 clap_complete = "4.5"
 tokio-tungstenite = { version = "0.26", features = ["rustls-tls-webpki-roots"] }
 notify = "6.1"
-reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+reqwest = { version = "0.13", features = ["json", "rustls"], default-features = false }
 
 [dev-dependencies]
 assert_cmd = "2"

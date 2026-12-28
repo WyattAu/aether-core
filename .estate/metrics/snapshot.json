@@ -1,0 +1,835 @@
+{
+  "data": {
+    "collected_at": "2026-12-28T05:02:12Z",
+    "commit": "dc8ef09",
+    "families": {
+      "bench": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/aether-core/target/criterion",
+          "source": "target/criterion (existing bench output)",
+          "status": "no-benches"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      },
+      "cargo": {
+        "data": {
+          "crate": "aether-core",
+          "downloads": 636,
+          "downloads_recent": 113,
+          "source": "https://crates.io/crates/aether-core",
+          "status": "ok",
+          "version_local": "2.0.0",
+          "version_published": "0.1.5",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-28T05:02:02Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-27T09:33:21Z",
+            "workflow": "SDK CI"
+          },
+          "pass_rate": 0.483,
+          "repo": "WyattAu/aether-core",
+          "runs_completed": 60,
+          "runs_success": 29,
+          "source": "https://github.com/WyattAu/aether-core/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-28T05:02:03Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2024",
+          "features": 0,
+          "files": 297,
+          "lines": 117113,
+          "msrv": "1.88",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 43,
+          "unwrap_expect": 2863
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-28T05:02:05Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "aether-core",
+              "direct_deps": 0,
+              "downloads": 636,
+              "github": "WyattAu/aether-core",
+              "license": "Apache-2.0",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 47,
+              "stars": 0,
+              "version": "0.1.5",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 236
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 51,
+          "contributors": 3,
+          "last_commit_age_days": 11,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 7
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 22,
+          "duplicate_crates": 58,
+          "duplicates": [
+            {
+              "crate": "anstream",
+              "versions": 2
+            },
+            {
+              "crate": "anstyle-parse",
+              "versions": 2
+            },
+            {
+              "crate": "axum",
+              "versions": 2
+            },
+            {
+              "crate": "axum-core",
+              "versions": 2
+            },
+            {
+              "crate": "base64",
+              "versions": 3
+            },
+            {
+              "crate": "bitflags",
+              "versions": 2
+            },
+            {
+              "crate": "core-foundation",
+              "versions": 2
+            },
+            {
+              "crate": "embedded-io",
+              "versions": 2
+            },
+            {
+              "crate": "getrandom",
+              "versions": 3
+            },
+            {
+              "crate": "hashbrown",
+              "versions": 4
+            },
+            {
+              "crate": "heck",
+              "versions": 2
+            },
+            {
+              "crate": "indexmap",
+              "versions": 2
+            },
+            {
+              "crate": "itertools",
+              "versions": 3
+            },
+            {
+              "crate": "jsonwebtoken",
+              "versions": 2
+            },
+            {
+              "crate": "linux-raw-sys",
+              "versions": 2
+            },
+            {
+              "crate": "lru",
+              "versions": 2
+            },
+            {
+              "crate": "matchit",
+              "versions": 2
+            },
+            {
+              "crate": "mio",
+              "versions": 2
+            },
+            {
+              "crate": "nix",
+              "versions": 2
+            },
+            {
+              "crate": "object",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 702,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "sync",
+          "ci_os_runners": 6,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2024",
+          "msrv": "1.88",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": true
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-28T05:02:05Z",
+        "ver": 1
+      },
+      "progress": {
+        "data": {
+          "files": 297,
+          "fixme": 0,
+          "hack": 0,
+          "lines": 117113,
+          "open_issues": 47,
+          "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+          "status": "ok",
+          "todo": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.progress",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      },
+      "secrets": {
+        "data": {
+          "findings": 4,
+          "source": "gitleaks detect over working tree",
+          "status": "ok",
+          "tool": "gitleaks"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.secrets",
+        "updated_at": "2026-12-28T05:02:11Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0482",
+              "package": "cap-primitives",
+              "title": "Paths or symlinks ending in a slash escape the sandbox"
+            },
+            {
+              "id": "RUSTSEC-2026-0204",
+              "package": "crossbeam-epoch",
+              "title": "Invalid pointer dereference in `fmt::Pointer` impl for `Atomic` and `Shared` when the underlying pointer is invalid"
+            },
+            {
+              "id": "RUSTSEC-2026-0387",
+              "package": "crypto-bigint",
+              "title": "Multiple timing variability issues in operations intended to be constant-time"
+            },
+            {
+              "id": "RUSTSEC-2026-0620",
+              "package": "curve25519-dalek",
+              "title": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend"
+            },
+            {
+              "id": "RUSTSEC-2026-0258",
+              "package": "h2",
+              "title": "h2 unbounded empty DATA frames"
+            },
+            {
+              "id": "RUSTSEC-2026-0459",
+              "package": "libsqlite3-sys",
+              "title": "`libsqlite3-sys` via C SQLite CVE-2026-119375"
+            },
+            {
+              "id": "RUSTSEC-2026-0185",
+              "package": "quinn-proto",
+              "title": " Remote memory exhaustion in quinn-proto from unbounded out-of-order stream reassembly"
+            },
+            {
+              "id": "RUSTSEC-2026-0338",
+              "package": "quinn-proto",
+              "title": "Remote peer can panic quinn-proto with zero-length STREAM frames during unordered reads"
+            },
+            {
+              "id": "RUSTSEC-2026-0339",
+              "package": "quinn-proto",
+              "title": "Unbounded growth of pending connection ID retirements in quinn-proto"
+            },
+            {
+              "id": "RUSTSEC-2026-0340",
+              "package": "quinn-proto",
+              "title": "Peer minimum ACK delay can panic quinn-proto when ACK_FREQUENCY transmission is enabled"
+            },
+            {
+              "id": "RUSTSEC-2026-0342",
+              "package": "quinn-proto",
+              "title": "Zero-length DATAGRAM frames bypass the receive buffer limit in quinn-proto"
+            },
+            {
+              "id": "RUSTSEC-2026-0523",
+              "package": "quinn-proto",
+              "title": "MAX_STREAM_DATA frame can open streams beyond the stream limit"
+            },
+            {
+              "id": "RUSTSEC-2026-0524",
+              "package": "quinn-proto",
+              "title": "Long Retry token can panic or exhaust memory in a QUIC client"
+            },
+            {
+              "id": "RUSTSEC-2026-0538",
+              "package": "quinn-udp",
+              "title": "Receive loop can spin after a truncated datagram"
+            },
+            {
+              "id": "RUSTSEC-2026-0233",
+              "package": "rkyv",
+              "title": "Crafted archives can cause a use-after-free during deserialization"
+            },
+            {
+              "id": "RUSTSEC-2026-0234",
+              "package": "rkyv",
+              "title": "Insufficient archive validation can cause out-of-bounds reads in archives containing hash tables"
+            },
+            {
+              "id": "RUSTSEC-2026-0235",
+              "package": "rkyv",
+              "title": "Insufficient archive validation can cause out-of-bounds reads in archives containing Rc/Arc"
+            },
+            {
+              "id": "RUSTSEC-2023-0071",
+              "package": "rsa",
+              "title": "Marvin Attack: potential key recovery through timing sidechannels"
+            },
+            {
+              "id": "RUSTSEC-2026-0285",
+              "package": "rustls",
+              "title": "TLS 1.3 handshake messages incorrectly accepted across encryption level boundaries"
+            },
+            {
+              "id": "RUSTSEC-2026-0346",
+              "package": "rustls",
+              "title": "`Debug` impls for client session values expose TLS secrets"
+            },
+            {
+              "id": "RUSTSEC-2026-0348",
+              "package": "rustls",
+              "title": "Brotli certificate decompression can allocate up to 1 GiB before authentication"
+            },
+            {
+              "id": "RUSTSEC-2026-0349",
+              "package": "rustls",
+              "title": "Unauthenticated ServerHello can downgrade later connections to classical key exchange"
+            },
+            {
+              "id": "RUSTSEC-2026-0049",
+              "package": "rustls-webpki",
+              "title": "CRLs not considered authoritative by Distribution Point due to faulty matching logic"
+            },
+            {
+              "id": "RUSTSEC-2026-0098",
+              "package": "rustls-webpki",
+              "title": "Name constraints for URI names were incorrectly accepted"
+            },
+            {
+              "id": "RUSTSEC-2026-0099",
+              "package": "rustls-webpki",
+              "title": "Name constraints were accepted for certificates asserting a wildcard name"
+            },
+            {
+              "id": "RUSTSEC-2026-0104",
+              "package": "rustls-webpki",
+              "title": "Reachable panic in certificate revocation list parsing"
+            },
+            {
+              "id": "RUSTSEC-2026-0382",
+              "package": "rustls-webpki",
+              "title": "Certificate verification may accept distrusted intermediates"
+            },
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            },
+            {
+              "id": "RUSTSEC-2026-0592",
+              "package": "url",
+              "title": "Stack overflow in `Url::origin()` on nested `blob:` URLs"
+            },
+            {
+              "id": "RUSTSEC-2025-0046",
+              "package": "wasmtime",
+              "title": "Host panic with `fd_renumber` WASIp1 function"
+            },
+            {
+              "id": "RUSTSEC-2025-0118",
+              "package": "wasmtime",
+              "title": "Unsound API access to a WebAssembly shared linear memory"
+            },
+            {
+              "id": "RUSTSEC-2026-0020",
+              "package": "wasmtime",
+              "title": "Guest-controlled resource exhaustion in WASI implementations"
+            },
+            {
+              "id": "RUSTSEC-2026-0021",
+              "package": "wasmtime",
+              "title": "Panic adding excessive fields to a `wasi:http/types.fields` instance"
+            },
+            {
+              "id": "RUSTSEC-2026-0085",
+              "package": "wasmtime",
+              "title": "Panic when lifting `flags` component value"
+            },
+            {
+              "id": "RUSTSEC-2026-0086",
+              "package": "wasmtime",
+              "title": "Host data leakage with 64-bit tables and Winch"
+            },
+            {
+              "id": "RUSTSEC-2026-0087",
+              "package": "wasmtime",
+              "title": "Wasmtime segfault or unused out-of-sandbox load with `f64x2.splat` operator on Cranelift x86-64"
+            },
+            {
+              "id": "RUSTSEC-2026-0088",
+              "package": "wasmtime",
+              "title": "Data leakage between pooling allocator instances"
+            },
+            {
+              "id": "RUSTSEC-2026-0089",
+              "package": "wasmtime",
+              "title": "Host panic when Winch compiler executes `table.fill`"
+            },
+            {
+              "id": "RUSTSEC-2026-0091",
+              "package": "wasmtime",
+              "title": "Out-of-bounds write or crash when transcoding component model strings"
+            },
+            {
+              "id": "RUSTSEC-2026-0092",
+              "package": "wasmtime",
+              "title": "Panic when transcoding misaligned component model UTF-16 strings"
+            },
+            {
+              "id": "RUSTSEC-2026-0093",
+              "package": "wasmtime",
+              "title": "Heap OOB read in component model UTF-16 to latin1+utf16 string transcoding"
+            },
+            {
+              "id": "RUSTSEC-2026-0094",
+              "package": "wasmtime",
+              "title": "Improperly masked return value from `table.grow` with Winch compiler backend"
+            },
+            {
+              "id": "RUSTSEC-2026-0095",
+              "package": "wasmtime",
+              "title": "Wasmtime with Winch compiler backend may allow a sandbox-escaping memory access"
+            },
+            {
+              "id": "RUSTSEC-2026-0096",
+              "package": "wasmtime",
+              "title": "Miscompiled guest heap access enables sandbox escape on aarch64 Cranelift"
+            },
+            {
+              "id": "RUSTSEC-2026-0222",
+              "package": "wasmtime",
+              "title": "Stores can mix up type indices between engines"
+            },
+            {
+              "id": "RUSTSEC-2026-0269",
+              "package": "wasmtime",
+              "title": "Filesystem sandbox escape when paths or symlinks contain trailing slashes"
+            },
+            {
+              "id": "RUSTSEC-2026-0316",
+              "package": "wasmtime",
+              "title": "Dynamic record lifting can allocate beyond the hostcall fuel limit"
+            },
+            {
+              "id": "RUSTSEC-2026-0363",
+              "package": "wasmtime",
+              "title": "Component-model handle tables are capped only per instance and charged to no limit"
+            },
+            {
+              "id": "RUSTSEC-2026-0379",
+              "package": "wasmtime",
+              "title": "Cranelift backend on aarch64 can jump to incorrect target on large Wasm `br_table` instruction"
+            },
+            {
+              "id": "RUSTSEC-2026-0380",
+              "package": "wasmtime",
+              "title": "Bit-packing in Cranelift compiler causes silent overflow and miscompilation"
+            },
+            {
+              "id": "RUSTSEC-2026-0424",
+              "package": "wasmtime",
+              "title": "Unchecked memory usage in transferring borrowed resources between components"
+            },
+            {
+              "id": "RUSTSEC-2026-0566",
+              "package": "wasmtime",
+              "title": "wasmtime-wasi: Unbounded host memory growth via empty writes to `AsyncWriteStream`"
+            },
+            {
+              "id": "RUSTSEC-2026-0569",
+              "package": "wasmtime",
+              "title": "Panic in `Caller::get_module_export` when a host function isn't called from WebAssembly"
+            },
+            {
+              "id": "RUSTSEC-2026-0571",
+              "package": "wasmtime",
+              "title": "wasmtime-wasi-http: Empty Body Writes can result in Unbound Heap Usage with HTTP/2"
+            },
+            {
+              "id": "RUSTSEC-2026-0633",
+              "package": "wasmtime",
+              "title": "Memory corruption when a non-exported module from a component is instantiated"
+            },
+            {
+              "id": "RUSTSEC-2026-0634",
+              "package": "wasmtime",
+              "title": "Cranelift spillslot offsets wrap for very large function frames"
+            },
+            {
+              "id": "RUSTSEC-2026-0637",
+              "package": "wasmtime",
+              "title": "Cranelift: various jump offsets could overflow at extreme ends of ranges."
+            },
+            {
+              "id": "RUSTSEC-2026-0638",
+              "package": "wasmtime",
+              "title": "Fuel amplification: Cranelift LICM can cause execution time superlinear in fuel use"
+            },
+            {
+              "id": "RUSTSEC-2026-0639",
+              "package": "wasmtime",
+              "title": "Wasm bulk memory operations (`memory.copy`, `memory.fill`) lack Spectre guards"
+            },
+            {
+              "id": "RUSTSEC-2026-0640",
+              "package": "wasmtime",
+              "title": "Invalid roots returned from struct/array downcasts on `OwnedRooted`/`ManuallyRooted`"
+            },
+            {
+              "id": "RUSTSEC-2026-0642",
+              "package": "wasmtime",
+              "title": "Stale stack limit on cross-thread re-entry allows guest to overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0646",
+              "package": "wasmtime",
+              "title": "Component self-instantiation with resources may lead to runtime panics"
+            },
+            {
+              "id": "RUSTSEC-2026-0648",
+              "package": "wasmtime",
+              "title": "Lists of zero-sized types consume no hostcall fuel; guest can stall host"
+            },
+            {
+              "id": "RUSTSEC-2026-0691",
+              "package": "wasmtime",
+              "title": "Nested Wasm entry on an async fiber gets a fresh stack limit, guest can abort host"
+            },
+            {
+              "id": "RUSTSEC-2026-0693",
+              "package": "wasmtime",
+              "title": "GC on another thread misses Wasm stack roots and corrupts GC heap leading to host panic"
+            },
+            {
+              "id": "RUSTSEC-2026-0149",
+              "package": "wasmtime-wasi",
+              "title": "WASI path_open(TRUNCATE) bypasses `FilePerms::WRITE` host restriction"
+            },
+            {
+              "id": "RUSTSEC-2026-0182",
+              "package": "wasmtime-wasi",
+              "title": "Leak in WASIp1 `fd_renumber` implementation"
+            },
+            {
+              "id": "RUSTSEC-2026-0188",
+              "package": "wasmtime-wasi",
+              "title": "WASI hard links and renames bypass wasmtime-wasi's FilePerms for destination"
+            },
+            {
+              "id": "RUSTSEC-2026-0314",
+              "package": "wasmtime-wasi",
+              "title": "Guest can panic host through filesystem datetime overflow"
+            },
+            {
+              "id": "RUSTSEC-2026-0321",
+              "package": "wasmtime-wasi",
+              "title": "WASI preview 0 implementation of `poll_oneoff` circumvents fuel consumption"
+            },
+            {
+              "id": "RUSTSEC-2026-0322",
+              "package": "wasmtime-wasi",
+              "title": "Excessive allocated memory on the host when guests don't have stdio"
+            },
+            {
+              "id": "RUSTSEC-2026-0323",
+              "package": "wasmtime-wasi",
+              "title": "fd_readdir copies uninitialized struct padding into guest memory"
+            },
+            {
+              "id": "RUSTSEC-2026-0352",
+              "package": "wasmtime-wasi",
+              "title": "Filesystem sandbox escape when renaming symlinks with trailing slashes"
+            },
+            {
+              "id": "RUSTSEC-2026-0587",
+              "package": "wasmtime-wasi",
+              "title": "WASI filesystem sandbox escape on Windows through a drive-prefixed path component"
+            },
+            {
+              "id": "RUSTSEC-2026-0383",
+              "package": "webpki-root-certs",
+              "title": "Bundled root certificates allow trust in distrusted emSign intermediates"
+            },
+            {
+              "id": "RUSTSEC-2026-0381",
+              "package": "webpki-roots",
+              "title": "Bundled root certificates allow trust in distrusted emSign intermediates"
+            },
+            {
+              "id": "RUSTSEC-2026-0391",
+              "package": "zstd",
+              "title": "Data from an abandoned stream leaks into the next stream on a reused context"
+            },
+            {
+              "id": "RUSTSEC-2026-0398",
+              "package": "zstd-safe",
+              "title": "`Seekable::decompress` sets a `Vec` length beyond its capacity for offsets past the end"
+            },
+            {
+              "id": "RUSTSEC-2026-0403",
+              "package": "zstd-safe",
+              "title": "Uninitialized memory exposed when streaming decompression of a legacy frame fails"
+            },
+            {
+              "id": "RUSTSEC-2026-0410",
+              "package": "zstd-sys",
+              "title": "WebAssembly allocator shim corrupts memory on allocation failure"
+            }
+          ],
+          "advisories_open": 82,
+          "source": "cargo audit (aether-core)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-28T05:02:05Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/aether-core/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-28T05:02:07Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/aether-core",
+        "unit": "text",
+        "value": "0.1.5"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/aether-core",
+        "unit": "count",
+        "value": 636
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/aether-core/actions",
+        "unit": "ratio",
+        "value": 0.483
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/aether-core/actions",
+        "unit": "count",
+        "value": 60
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 82
+      },
+      {
+        "label": "measured",
+        "name": "code.lines",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 117113
+      },
+      {
+        "label": "measured",
+        "name": "code.files",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 297
+      },
+      {
+        "label": "measured",
+        "name": "code.unsafe_blocks",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 43
+      },
+      {
+        "label": "measured",
+        "name": "code.unwraps",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 2863
+      },
+      {
+        "label": "measured",
+        "name": "code.msrv",
+        "source": "Cargo.toml",
+        "unit": "text",
+        "value": "1.88"
+      },
+      {
+        "label": "measured",
+        "name": "graph.lock_packages",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 702
+      },
+      {
+        "label": "measured",
+        "name": "graph.deps_direct",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 22
+      },
+      {
+        "label": "measured",
+        "name": "graph.duplicate_crates",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 58
+      },
+      {
+        "label": "measured",
+        "name": "progress.todo",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.fixme",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.open_issues",
+        "source": "GitHub open issues+PRs",
+        "unit": "count",
+        "value": 47
+      },
+      {
+        "label": "measured",
+        "name": "security.secrets_found",
+        "source": "gitleaks detect",
+        "unit": "count",
+        "value": 4
+      }
+    ],
+    "repo": "aether-core",
+    "repo_slug": "WyattAu/aether-core"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-28T05:02:12Z",
+  "ver": 1
+}

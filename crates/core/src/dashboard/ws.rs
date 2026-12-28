@@ -257,13 +257,13 @@ async fn handle_socket(socket: WebSocket, state: Arc<DashboardState>) {
                             timestamp: chrono::Utc::now().timestamp(),
                         };
                         let json = serde_json::to_string(&msg).unwrap_or_default();
-                        if ws_tx.send(Message::Text(json)).await.is_err() {
+                        if ws_tx.send(Message::Text(json.into())).await.is_err() {
                             break;
                         }
                     }
                     Ok(msg) = rx.recv() => {
                         let json = serde_json::to_string(&msg).unwrap_or_default();
-                        if ws_tx.send(Message::Text(json)).await.is_err() {
+                        if ws_tx.send(Message::Text(json.into())).await.is_err() {
                             break;
                         }
                     }

@@ -13,7 +13,7 @@ path = "src/main.rs"
 
 [dependencies]
 aether-core = { workspace = true }
-axum = { version = "0.7", features = ["json", "macros", "ws"] }
+axum = { version = "0.8", features = ["json", "macros", "ws"] }
 tokio = { workspace = true, features = ["signal", "rt"] }
 rusqlite = { version = "0.32", features = ["bundled"], optional = true }
 serde = { workspace = true }
