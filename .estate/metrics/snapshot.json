@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-28T05:02:12Z",
-    "commit": "dc8ef09",
+    "collected_at": "2026-12-29T05:02:05Z",
+    "commit": "44eee5a",
     "families": {
       "bench": {
         "data": {
@@ -11,13 +11,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:00Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "aether-core",
-          "downloads": 636,
+          "downloads": 639,
           "downloads_recent": 113,
           "source": "https://crates.io/crates/aether-core",
           "status": "ok",
@@ -27,14 +27,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-28T05:02:02Z",
+        "updated_at": "2026-12-29T05:01:56Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-27T09:33:21Z",
-            "workflow": "SDK CI"
+            "at": "2026-12-28T14:58:36Z",
+            "workflow": "Security"
           },
           "pass_rate": 0.483,
           "repo": "WyattAu/aether-core",
@@ -46,7 +46,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-28T05:02:03Z",
+        "updated_at": "2026-12-29T05:01:57Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-28T05:02:05Z",
+        "updated_at": "2026-12-29T05:01:59Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "aether-core",
               "direct_deps": 0,
-              "downloads": 636,
+              "downloads": 639,
               "github": "WyattAu/aether-core",
               "license": "Apache-2.0",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:00Z",
         "ver": 1
       },
       "docs": {
@@ -103,21 +103,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:00Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 51,
+          "commits_90d": 52,
           "contributors": 3,
-          "last_commit_age_days": 11,
+          "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 7
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:00Z",
         "ver": 1
       },
       "graph": {
@@ -212,7 +212,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:00Z",
         "ver": 1
       },
       "platform": {
@@ -231,7 +231,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-28T05:02:05Z",
+        "updated_at": "2026-12-29T05:01:59Z",
         "ver": 1
       },
       "progress": {
@@ -247,7 +247,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:01Z",
         "ver": 1
       },
       "secrets": {
@@ -259,7 +259,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-28T05:02:11Z",
+        "updated_at": "2026-12-29T05:02:04Z",
         "ver": 1
       },
       "security": {
@@ -682,7 +682,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-28T05:02:05Z",
+        "updated_at": "2026-12-29T05:01:59Z",
         "ver": 1
       },
       "size": {
@@ -692,7 +692,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-28T05:02:07Z",
+        "updated_at": "2026-12-29T05:02:00Z",
         "ver": 1
       }
     },
@@ -710,7 +710,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/aether-core",
         "unit": "count",
-        "value": 636
+        "value": 639
       },
       {
         "label": "measured",
@@ -830,6 +830,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-28T05:02:12Z",
+  "updated_at": "2026-12-29T05:02:05Z",
   "ver": 1
 }
