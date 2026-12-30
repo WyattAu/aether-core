@@ -83,7 +83,7 @@ utoipa = "5"
 reqwest = { version = "0.13", features = ["json", "rustls", "stream", "query"], default-features = false }
 cryptkit = { workspace = true }
 ws-kit = { version = "0.4", default-features = false }
-ws-barbican = { version = "0.1" }
+ws-barbican = { version = "0.2" }
 regex = "1.11"
 glob = "0.3"
 tokio-stream = "0.1"
