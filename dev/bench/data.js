@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798625653799,
+  "lastUpdate": 1798646857125,
   "repoUrl": "https://github.com/WyattAu/aether-core",
   "entries": {
     "Benchmark": [
@@ -7695,6 +7695,90 @@ window.BENCHMARK_DATA = {
             "name": "registry/concurrent/4_threads_1000_each",
             "value": 313997696,
             "range": "± 145253370",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wyatt_au@protonmail.com",
+            "name": "WyattAu",
+            "username": "WyattAu"
+          },
+          "committer": {
+            "email": "wyatt_au@protonmail.com",
+            "name": "WyattAu",
+            "username": "WyattAu"
+          },
+          "distinct": true,
+          "id": "af52b209111c4597f0153b9785072b51a0efd060",
+          "message": "fix(deps): barbican 0.3.0 + ws-barbican 0.2.1 (tokenkit 3.0.0/jiff chain) - rsa + crypto-bigint leave the graph; wasmtime majors remain",
+          "timestamp": "2026-12-30T15:44:30Z",
+          "tree_id": "2812d17ba2cabbe83e63bcc58ba5379a2224a1b7",
+          "url": "https://github.com/WyattAu/aether-core/commit/af52b209111c4597f0153b9785072b51a0efd060"
+        },
+        "date": 1798646856152,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "registry/register/100",
+            "value": 6361835,
+            "range": "± 133077",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/1000",
+            "value": 89355717,
+            "range": "± 86000190",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/10000",
+            "value": 907852913,
+            "range": "± 249779976",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/100",
+            "value": 23,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/1000",
+            "value": 23,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/10000",
+            "value": 23,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/100",
+            "value": 2436,
+            "range": "± 11",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/1000",
+            "value": 21181,
+            "range": "± 214",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/10000",
+            "value": 208233,
+            "range": "± 944",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/concurrent/4_threads_1000_each",
+            "value": 509211305,
+            "range": "± 123291907",
             "unit": "ns/iter"
           }
         ]
