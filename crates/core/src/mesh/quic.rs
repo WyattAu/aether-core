@@ -231,7 +231,10 @@ impl QuicEndpoint {
         // times out on BOTH sides (verified: CI ubuntu runners and local
         // kernels behave identically). Both endpoints must advertise the
         // same protocol token.
-        let mut server_crypto = rustls::ServerConfig::builder()
+        let provider = Arc::new(rustls::crypto::aws_lc_rs::default_provider());
+        let mut server_crypto = rustls::ServerConfig::builder_with_provider(provider)
+            .with_safe_default_protocol_versions()
+            .map_err(|e| Error::internal(format!("protocol versions: {}", e)))?
             .with_no_client_auth()
             .with_single_cert(certs, cert_config.private_key())
             .map_err(|e| Error::internal(format!("Server config failed: {}", e)))?;
@@ -251,7 +254,10 @@ impl QuicEndpoint {
             .add(cert_config.cert.clone())
             .map_err(|e| Error::internal(format!("Failed to add cert to roots: {}", e)))?;
 
-        let mut client_crypto = rustls::ClientConfig::builder()
+        let provider = Arc::new(rustls::crypto::aws_lc_rs::default_provider());
+        let mut client_crypto = rustls::ClientConfig::builder_with_provider(provider)
+            .with_safe_default_protocol_versions()
+            .map_err(|e| Error::internal(format!("protocol versions: {}", e)))?
             .with_root_certificates(roots)
             .with_no_client_auth();
         client_crypto.alpn_protocols = vec![MESH_ALPN.as_bytes().to_vec()];

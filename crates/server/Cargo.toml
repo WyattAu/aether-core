@@ -15,7 +15,7 @@ path = "src/main.rs"
 aether-core = { workspace = true }
 axum = { version = "0.8", features = ["json", "macros", "ws"] }
 tokio = { workspace = true, features = ["signal", "rt"] }
-rusqlite = { version = "0.32", features = ["bundled"], optional = true }
+rusqlite = { version = "0.44", features = ["bundled"], optional = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 tower-http = { version = "0.5", features = ["cors", "trace", "compression-gzip"] }
@@ -27,6 +27,7 @@ clap = { workspace = true }
 async-trait = "0.1"
 thiserror = { workspace = true }
 tokenkit = { workspace = true, optional = true }
+jsonwebtoken = { workspace = true, optional = true }
 ws-barbican = { version = "0.1" }
 ws-kit = { version = "0.4", default-features = false }
 zeroize = "1"
@@ -45,7 +46,7 @@ wasm = ["aether-core/wasm"]
 # server binary (see main.rs).
 mesh = ["aether-core/mesh"]
 sqlite = ["dep:rusqlite"]
-jwt = ["dep:tokenkit"]
+jwt = ["dep:tokenkit", "dep:jsonwebtoken"]
 io_uring = ["dep:monoio"]
 
 [lints]

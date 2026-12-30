@@ -216,7 +216,8 @@ impl StateBackend for SqliteStateBackend {
                     )
                     .map_err(|e| StorageError::Internal(format!("JSON parse failed: {e}")))?,
                     version: row
-                        .get(2)
+                        .get::<_, i64>(2)
+                        .map(|v| u64::try_from(v).unwrap_or(0))
                         .map_err(|e| StorageError::Internal(e.to_string()))?,
                 };
                 Ok(Some(kv))
@@ -249,7 +250,7 @@ impl StateBackend for SqliteStateBackend {
             .query_row(
                 "SELECT version FROM actor_state WHERE actor_id = ?1 AND key = ?2",
                 rusqlite::params![actor_id, key],
-                |row| row.get(0),
+                |row| row.get::<_, i64>(0).map(|v| u64::try_from(v).unwrap_or(0)),
             )
             .map_err(|e| StorageError::Internal(format!("version read failed: {e}")))?;
 

@@ -132,6 +132,29 @@ pub struct JwtConfig {
 }
 
 #[cfg(feature = "jwt")]
+/// Install the process-level rustls crypto provider exactly once.
+///
+/// The dependency graph carries BOTH tokenkit 1.0.1 (which hard-codes
+/// jsonwebtoken's `rust_crypto` backend, via ws-barbican/barbican) and
+/// tokenkit 2.0.0 (`aws_lc_rs`), so jsonwebtoken 11's feature-based
+/// auto-detection sees two providers and panics. aws_lc_rs is the estate
+/// choice (matches rustls's default and the tokenkit 2.0 backend).
+#[cfg(feature = "jwt")]
+/// Install jsonwebtoken 11's process-level crypto provider exactly once.
+///
+/// The graph carries BOTH backends: tokenkit 1.0.1 (via ws-barbican/
+/// barbican) hard-codes jsonwebtoken's `rust_crypto`, while tokenkit 2.0
+/// hard-codes `aws_lc_rs`. With both features unified, jsonwebtoken's
+/// feature-based auto-detection panics; the explicit install selects
+/// aws_lc_rs (the estate choice, matching rustls's default).
+pub(crate) fn install_jwt_crypto_provider_once() {
+    static INSTALL: std::sync::Once = std::sync::Once::new();
+    INSTALL.call_once(|| {
+        let _ = jsonwebtoken::crypto::aws_lc::DEFAULT_PROVIDER.install_default();
+    });
+}
+
+#[cfg(feature = "jwt")]
 impl JwtConfig {
     /// Create a new JWT config with the given signing secret.
     pub fn new(secret: impl Into<String>) -> Self {
@@ -404,6 +427,7 @@ fn validate_jwt(config: &JwtConfig, token: &str) -> Option<JwtClaims> {
         ..Default::default()
     };
 
+    install_jwt_crypto_provider_once();
     let service = JwtService::new(service_config);
     service.decode::<JwtClaims>(token).ok()
 }
@@ -577,6 +601,7 @@ mod tests {
     #[cfg(feature = "jwt")]
     #[test]
     fn test_jwt_roundtrip() {
+        install_jwt_crypto_provider_once();
         let config = AuthConfig::builder().jwt_secret("test-secret").build();
 
         let token = generate_test_token("test-secret", "user-42").expect("token generation failed");
@@ -590,6 +615,7 @@ mod tests {
     #[cfg(feature = "jwt")]
     #[test]
     fn test_jwt_wrong_secret() {
+        install_jwt_crypto_provider_once();
         let config = AuthConfig::builder().jwt_secret("correct-secret").build();
 
         let token =
@@ -601,6 +627,7 @@ mod tests {
     #[cfg(feature = "jwt")]
     #[test]
     fn test_jwt_with_issuer_validation() {
+        install_jwt_crypto_provider_once();
         let config = AuthConfig::builder()
             .jwt_config(JwtConfig::new("test-secret").with_issuer("aether-prod"))
             .build();

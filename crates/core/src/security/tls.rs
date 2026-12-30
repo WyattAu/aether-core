@@ -8,6 +8,22 @@ use rustls::{ClientConfig, RootCertStore, ServerConfig};
 use std::sync::Arc;
 use std::time::Duration;
 
+/// Install the process-level rustls crypto provider exactly once.
+///
+/// The estate's dependency graph carries both ring (via quinn/rcgen) and
+/// aws-lc-rs (via tokenkit 2.0/jsonwebtoken 11), so rustls's provider
+/// auto-detection is ambiguous and jsonwebtoken 11 panics at runtime
+/// without an explicit install. aws_lc_rs is the estate choice: it
+/// matches tokenkit 2.0's backend and rustls's default feature set.
+/// Call this once before any JWT or TLS operation; later calls are
+/// no-ops (the process default is installed exactly once).
+pub fn install_crypto_provider_once() {
+    static INSTALL: std::sync::Once = std::sync::Once::new();
+    INSTALL.call_once(|| {
+        let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
+    });
+}
+
 use super::{CertificateAuthority, CertificateRevocationList, NodeIdentity};
 
 /// Builder for constructing TLS configurations.
@@ -117,7 +133,9 @@ impl TlsConfigBuilder {
             .add(ca_cert.clone())
             .map_err(|e| Error::internal(format!("Failed to add CA to roots: {}", e)))?;
 
-        let client_cert_verifier = rustls::server::WebPkiClientVerifier::builder(roots.into());
+        let provider = Arc::new(rustls::crypto::aws_lc_rs::default_provider());
+        let client_cert_verifier =
+            rustls::server::WebPkiClientVerifier::builder_with_provider(roots.into(), provider);
 
         let verifier = client_cert_verifier
             .build()
@@ -125,7 +143,10 @@ impl TlsConfigBuilder {
 
         let _ = self.verify_client;
 
-        let mut config = ServerConfig::builder()
+        let provider = Arc::new(rustls::crypto::aws_lc_rs::default_provider());
+        let mut config = ServerConfig::builder_with_provider(provider)
+            .with_safe_default_protocol_versions()
+            .map_err(|e| Error::internal(format!("protocol versions: {}", e)))?
             .with_client_cert_verifier(verifier)
             .with_single_cert(cert_chain, private_key)
             .map_err(|e| Error::internal(format!("Failed to create server config: {}", e)))?;
@@ -155,7 +176,10 @@ impl TlsConfigBuilder {
             .add(ca_cert)
             .map_err(|e| Error::internal(format!("Failed to add CA to roots: {}", e)))?;
 
-        let config = ClientConfig::builder()
+        let provider = Arc::new(rustls::crypto::aws_lc_rs::default_provider());
+        let config = ClientConfig::builder_with_provider(provider)
+            .with_safe_default_protocol_versions()
+            .map_err(|e| Error::internal(format!("protocol versions: {}", e)))?
             .with_root_certificates(roots)
             .with_client_auth_cert(cert_chain, private_key)
             .map_err(|e| Error::internal(format!("Failed to create client config: {}", e)))?;
