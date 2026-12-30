@@ -1,50 +1,52 @@
 {
   "data": {
-    "collected_at": "2026-12-29T12:40:55Z",
-    "commit": "514ad0e",
+    "collected_at": "2026-12-30T05:04:32Z",
+    "commit": "cb5e8c8",
     "families": {
       "bench": {
         "data": {
-          "dir": "./target/criterion",
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/aether-core/target/criterion",
           "source": "target/criterion (existing bench output)",
           "status": "no-benches"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-29T12:40:47Z",
+        "updated_at": "2026-12-30T05:04:17Z",
         "ver": 1
       },
       "cargo": {
         "data": {
-          "crate": "",
-          "error": "crates.io: https://crates.io/api/v1/crates/: status code 404",
-          "source": "https://crates.io/crates/",
-          "status": "error",
+          "crate": "aether-core",
+          "downloads": 642,
+          "downloads_recent": 116,
+          "source": "https://crates.io/crates/aether-core",
+          "status": "ok",
           "version_local": "2.0.0",
+          "version_published": "0.1.5",
           "workspace_crates": 1
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-29T12:40:41Z",
+        "updated_at": "2026-12-30T05:04:10Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-29T11:55:44Z",
-            "workflow": "Integration Tests"
+            "at": "2026-12-30T04:30:22Z",
+            "workflow": "Aether CI"
           },
-          "pass_rate": 0.463,
+          "pass_rate": 0.542,
           "repo": "WyattAu/aether-core",
-          "runs_completed": 54,
-          "runs_success": 25,
+          "runs_completed": 59,
+          "runs_success": 32,
           "source": "https://github.com/WyattAu/aether-core/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-29T12:40:42Z",
+        "updated_at": "2026-12-30T05:04:12Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +54,7 @@
           "edition": "2024",
           "features": 0,
           "files": 297,
-          "lines": 117113,
+          "lines": 117171,
           "msrv": "1.88",
           "source": "source scan + Cargo.toml",
           "status": "ok",
@@ -61,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-29T12:40:46Z",
+        "updated_at": "2026-12-30T05:04:16Z",
         "ver": 1
       },
       "competitors": {
@@ -87,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-29T12:40:47Z",
+        "updated_at": "2026-12-30T05:04:17Z",
         "ver": 1
       },
       "docs": {
@@ -101,12 +103,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-29T12:40:47Z",
+        "updated_at": "2026-12-30T05:04:17Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 53,
+          "commits_90d": 54,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -115,13 +117,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-29T12:40:47Z",
+        "updated_at": "2026-12-30T05:04:17Z",
         "ver": 1
       },
       "graph": {
         "data": {
-          "deps_direct": 22,
-          "duplicate_crates": 69,
+          "deps_direct": 23,
+          "duplicate_crates": 70,
           "duplicates": [
             {
               "crate": "anstream",
@@ -204,13 +206,13 @@
               "versions": 4
             }
           ],
-          "lock_packages": 709,
+          "lock_packages": 712,
           "source": "Cargo.lock",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-29T12:40:47Z",
+        "updated_at": "2026-12-30T05:04:17Z",
         "ver": 1
       },
       "platform": {
@@ -229,7 +231,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-29T12:40:46Z",
+        "updated_at": "2026-12-30T05:04:16Z",
         "ver": 1
       },
       "progress": {
@@ -237,7 +239,7 @@
           "files": 297,
           "fixme": 0,
           "hack": 0,
-          "lines": 117113,
+          "lines": 117171,
           "open_issues": 47,
           "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
           "status": "ok",
@@ -245,7 +247,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-29T12:40:48Z",
+        "updated_at": "2026-12-30T05:04:18Z",
         "ver": 1
       },
       "secrets": {
@@ -257,7 +259,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-29T12:40:54Z",
+        "updated_at": "2026-12-30T05:04:31Z",
         "ver": 1
       },
       "security": {
@@ -267,16 +269,6 @@
               "id": "RUSTSEC-2026-0387",
               "package": "crypto-bigint",
               "title": "Multiple timing variability issues in operations intended to be constant-time"
-            },
-            {
-              "id": "RUSTSEC-2026-0620",
-              "package": "curve25519-dalek",
-              "title": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend"
-            },
-            {
-              "id": "RUSTSEC-2026-0459",
-              "package": "libsqlite3-sys",
-              "title": "`libsqlite3-sys` via C SQLite CVE-2026-119375"
             },
             {
               "id": "RUSTSEC-2023-0071",
@@ -509,55 +501,253 @@
               "title": "WASI filesystem sandbox escape on Windows through a drive-prefixed path component"
             }
           ],
-          "advisories_open": 49,
-          "source": "cargo audit (.)",
-          "status": "ok"
+          "advisories_open": 47,
+          "source": "cargo audit (aether-core)",
+          "status": "ok",
+          "vulns": 47,
+          "warnings": 9
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-29T12:40:45Z",
+        "updated_at": "2026-12-30T05:04:15Z",
         "ver": 1
       },
       "size": {
         "data": {
-          "dir": "./target/release",
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/aether-core/target/release",
           "status": "not-built"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-29T12:40:47Z",
+        "updated_at": "2026-12-30T05:04:17Z",
         "ver": 1
       }
     },
-    "history": {},
+    "history": {
+      "cargo.downloads": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 636.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 639.0
+        }
+      ],
+      "ci.pass_rate.30d": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 0.467
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 0.483
+        }
+      ],
+      "ci.runs_completed.30d": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 60.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 60.0
+        }
+      ],
+      "code.files": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 297.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 297.0
+        }
+      ],
+      "code.lines": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 117113.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 117113.0
+        }
+      ],
+      "code.unsafe_blocks": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 43.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 43.0
+        }
+      ],
+      "code.unwraps": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 2863.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 2863.0
+        }
+      ],
+      "graph.deps_direct": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 22.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 22.0
+        }
+      ],
+      "graph.duplicate_crates": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 58.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 58.0
+        }
+      ],
+      "graph.lock_packages": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 702.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 702.0
+        }
+      ],
+      "progress.fixme": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 0.0
+        }
+      ],
+      "progress.open_issues": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 47.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 47.0
+        }
+      ],
+      "progress.todo": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 0.0
+        }
+      ],
+      "security.advisories.open": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 82.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 82.0
+        }
+      ],
+      "security.secrets_found": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 4.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 4.0
+        }
+      ],
+      "workspace.crate_count": [
+        {
+          "ts": "2026-12-26T20:12:22Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-29T05:02:05Z",
+          "value": 1.0
+        }
+      ]
+    },
     "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/aether-core",
+        "unit": "text",
+        "value": "0.1.5"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/aether-core",
+        "unit": "count",
+        "value": 642
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
       {
         "label": "measured",
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/aether-core/actions",
         "unit": "ratio",
-        "value": 0.463
+        "value": 0.542
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/aether-core/actions",
         "unit": "count",
-        "value": 54
+        "value": 59
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
-        "source": "cargo audit",
+        "source": "cargo audit (aether-core)",
         "unit": "count",
-        "value": 49
+        "value": 47
+      },
+      {
+        "label": "measured",
+        "name": "security.vulns",
+        "source": "cargo audit (aether-core)",
+        "unit": "count",
+        "value": 47
+      },
+      {
+        "label": "measured",
+        "name": "security.warnings",
+        "source": "cargo audit (aether-core)",
+        "unit": "count",
+        "value": 9
       },
       {
         "label": "measured",
         "name": "code.lines",
         "source": "source scan + Cargo.toml",
         "unit": "count",
-        "value": 117113
+        "value": 117171
       },
       {
         "label": "measured",
@@ -592,21 +782,21 @@
         "name": "graph.lock_packages",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 709
+        "value": 712
       },
       {
         "label": "measured",
         "name": "graph.deps_direct",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 22
+        "value": 23
       },
       {
         "label": "measured",
         "name": "graph.duplicate_crates",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 69
+        "value": 70
       },
       {
         "label": "measured",
@@ -637,11 +827,11 @@
         "value": 4
       }
     ],
-    "repo": ".",
+    "repo": "aether-core",
     "repo_slug": "WyattAu/aether-core"
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-29T12:40:55Z",
+  "updated_at": "2026-12-30T05:04:32Z",
   "ver": 1
 }
