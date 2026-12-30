@@ -18,21 +18,21 @@ Aether is a distributed runtime that deprecates the Kubernetes/Docker stack by t
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.1.5</td><td></td></tr>
-<tr><td>downloads</td><td>642</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>644</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>54.2 %</td><td><sub>↑</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>59</td><td><sub>=</sub></td></tr>
-<tr><td>security.advisories.open</td><td>47</td><td><sub>=</sub></td></tr>
-<tr><td>advisories vulns</td><td>47</td><td></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>55.0 %</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>60</td><td><sub>=</sub></td></tr>
+<tr><td>security.advisories.open</td><td>45</td><td><sub>=</sub></td></tr>
+<tr><td>advisories vulns</td><td>45</td><td></td></tr>
 <tr><td>advisories warnings</td><td>9</td><td></td></tr>
 <tr><td>code.lines</td><td>117,171</td><td><sub>=</sub></td></tr>
 <tr><td>code.files</td><td>297</td><td><sub>=</sub></td></tr>
 <tr><td>code.unsafe_blocks</td><td>43</td><td><sub>=</sub></td></tr>
 <tr><td>code.unwraps</td><td>2,863</td><td><sub>=</sub></td></tr>
 <tr><td>code.msrv</td><td>1.88</td><td></td></tr>
-<tr><td>graph.lock_packages</td><td>712</td><td><sub>=</sub></td></tr>
+<tr><td>graph.lock_packages</td><td>691</td><td><sub>=</sub></td></tr>
 <tr><td>graph.deps_direct</td><td>23</td><td><sub>=</sub></td></tr>
-<tr><td>graph.duplicate_crates</td><td>70</td><td><sub>=</sub></td></tr>
+<tr><td>graph.duplicate_crates</td><td>69</td><td><sub>=</sub></td></tr>
 <tr><td>progress.todo</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>progress.fixme</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>progress.open_issues</td><td>47</td><td><sub>=</sub></td></tr>
@@ -55,7 +55,7 @@ Aether is a distributed runtime that deprecates the Kubernetes/Docker stack by t
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| aether-core | 0.1.5 | 642 | 0 | 47 | n/a | 0 | false | false |
+| aether-core | 0.1.5 | 644 | 0 | 47 | n/a | 0 | false | false |
 </details>
 
 <details>
@@ -64,7 +64,7 @@ Aether is a distributed runtime that deprecates the Kubernetes/Docker stack by t
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| aether-core | 0.1.5 | 642 | 0 | 47 | n/a | 0 | false | false |
+| aether-core | 0.1.5 | 644 | 0 | 47 | n/a | 0 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
