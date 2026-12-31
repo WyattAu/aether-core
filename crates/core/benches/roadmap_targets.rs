@@ -11,6 +11,7 @@
 //! | 4 | State Read (local)          | < 10µs         |
 //! | 5 | Actor Density               | 100,000/node   |
 
+#![allow(clippy::unwrap_used, clippy::expect_used)] // the bench setup unwraps are the preconditions
 use criterion::{BenchmarkId, Criterion, Throughput, black_box, criterion_group, criterion_main};
 use std::sync::Arc;
 

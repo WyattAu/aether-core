@@ -1,3 +1,4 @@
+#![allow(clippy::expect_used)] // the test preconditions: the expects ARE the diagnostics
 #![allow(missing_docs)]
 #![deny(unsafe_code)]
 

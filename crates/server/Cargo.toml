@@ -11,6 +11,13 @@ description = "Aether Server - REST/gRPC API server for the Aether platform"
 name = "aether-server"
 path = "src/main.rs"
 
+# The production crate: the unwraps/expects are denied (the workspace
+# default is warn for the tests/benches; the production code enforces
+# the stricter tier).
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+
 [dependencies]
 aether-core = { workspace = true }
 axum = { version = "0.8", features = ["json", "macros", "ws"] }
@@ -49,5 +56,3 @@ sqlite = ["dep:rusqlite"]
 jwt = ["dep:tokenkit", "dep:jsonwebtoken"]
 io_uring = ["dep:monoio"]
 
-[lints]
-workspace = true

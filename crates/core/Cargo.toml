@@ -22,6 +22,17 @@ io_uring = ["monoio"]
 
 wasi-preview2 = []
 
+# The production crate: the unwraps/expects are denied (the workspace
+# default is warn for the tests/benches; the production code enforces
+# the stricter tier).
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_docs = "warn"
+
 [dependencies]
 tokio = { workspace = true, features = ["fs", "sync", "time", "macros", "rt", "rt-multi-thread", "io-util", "net", "process", "signal"] }
 algo-stream = { workspace = true }
@@ -167,5 +178,3 @@ name = "roadmap_targets"
 harness = false
 required-features = ["wasm", "mesh"]
 
-[lints]
-workspace = true

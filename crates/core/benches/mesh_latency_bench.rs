@@ -3,6 +3,7 @@
 //! Benchmarks for intra-node message delivery and actor-to-actor latency.
 //! Target: <1ms P99 intra-node latency
 
+#![allow(clippy::unwrap_used)] // the bench setup unwraps are the preconditions
 use criterion::{BenchmarkId, Criterion, Throughput, black_box, criterion_group, criterion_main};
 use std::sync::Arc;
 use std::time::{Duration, Instant};

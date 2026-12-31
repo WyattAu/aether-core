@@ -3,6 +3,7 @@
 //! Benchmarks for message send/receive performance.
 //! Target: 10M messages/second throughput
 
+#![allow(clippy::unwrap_used, clippy::expect_used)] // the bench setup unwraps are the preconditions
 use criterion::{BenchmarkId, Criterion, Throughput, black_box, criterion_group, criterion_main};
 use std::sync::Arc;
 

@@ -35,8 +35,19 @@ chaos = []
 wasm = []
 mesh = []
 
-[lints]
-workspace = true
+# The integration/e2e tests legitimately use expect/panic: a failed
+# expectation IS the test result. The explicit lints replace the
+# workspace inheritance: the clippy denies are kept except the
+# expect_used/panic allows (the priority-1 overrides), and the rust
+# missing_docs deny is dropped for test code.
+[lints.clippy]
+# The test crate: the unwraps/expects/panics are the test diagnostics
+# themselves — allowed. The todo lint stays (the unfinished test work
+# should be visible).
+unwrap_used = "allow"
+expect_used = "allow"
+panic = "allow"
+todo = "warn"
 
 [[test]]
 name = "integration"

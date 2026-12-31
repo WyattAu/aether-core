@@ -442,7 +442,6 @@ async fn test_actor_scheduler_with_multiple_actors() {
     // Verify statistics
     let stats = scheduler.stats();
     assert!(stats.total_messages_processed > 0);
-    assert!(stats.total_stolen >= 0);
     assert_eq!(stats.worker_count, 4);
 
     // Verify load distribution across workers

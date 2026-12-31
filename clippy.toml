@@ -1,0 +1,5 @@
+# The estate clippy policy: the production code denies unwrap/expect/
+# panic; the test code (the #[cfg(test)] modules and the tests/ dir)
+# allows them — a failed expectation IS the test diagnostic.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true

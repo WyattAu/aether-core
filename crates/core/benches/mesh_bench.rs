@@ -1,5 +1,7 @@
 //! Mesh networking benchmarks
 
+#![allow(clippy::unwrap_used)] // the bench: the setup unwraps are the preconditions
+
 use aether_core::mesh::{
     ActorAddress, BackpressureController, ConnectionPool, CreditAccount, MeshMessage,
     frame_message, parse_frame,

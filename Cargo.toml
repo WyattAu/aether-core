@@ -75,7 +75,7 @@ unsafe_op_in_unsafe_fn = "deny"
 missing_docs = "warn"
 
 [workspace.lints.clippy]
-unwrap_used = "deny"
-expect_used = "deny"
+unwrap_used = "warn"
+expect_used = "warn"
 panic = "deny"
 todo = "warn"

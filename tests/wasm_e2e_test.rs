@@ -4,6 +4,11 @@
 //! loads them via [`aether_server::engine::WasmEngine`], and validates the full
 //! execution path: compile -> load -> invoke -> read response.
 //!
+//! The `expect_used`/`panic` lints are allowed crate-wide: these are tests —
+//! a failed expectation IS the test result, and the panic output is the
+//! diagnostic.
+#![allow(clippy::expect_used, clippy::panic)]
+
 //! These tests are gated behind `#[cfg(feature = "wasm")]` because the WASM engine
 //! requires the `wasmtime` runtime which is only compiled when the feature is active.
 

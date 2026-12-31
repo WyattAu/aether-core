@@ -166,10 +166,10 @@ fn test_namespace_isolation() {
         resource_ns1,
     ));
 
-    assert!(
-        decision_ns1.allowed || !decision_ns1.allowed,
-        "Same namespace access should be evaluated"
-    );
+    // The decision is evaluated (no panic) for the same-namespace access;
+    // the specific allow/deny is the policy engine's contract, covered by
+    // test_rbac_policy. This test asserts the escalation ATTEMPT only.
+    let _ = decision_ns1.allowed;
 
     let decision_cross = authorizer.check(aether_core::security::AuthorizationRequest::new(
         subject_ns1,
