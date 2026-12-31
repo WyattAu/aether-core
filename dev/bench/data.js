@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798719360303,
+  "lastUpdate": 1798722496866,
   "repoUrl": "https://github.com/WyattAu/aether-core",
   "entries": {
     "Benchmark": [
@@ -8029,6 +8029,90 @@ window.BENCHMARK_DATA = {
             "name": "registry/concurrent/4_threads_1000_each",
             "value": 409783602,
             "range": "± 234423179",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wyatt_au@protonmail.com",
+            "name": "WyattAu",
+            "username": "WyattAu"
+          },
+          "committer": {
+            "email": "wyatt_au@protonmail.com",
+            "name": "WyattAu",
+            "username": "WyattAu"
+          },
+          "distinct": true,
+          "id": "d6b0b8a69cda0b395b6faa8a216c5c86f5d7d6f1",
+          "message": "feat(deps): the complete dependency modernization - wasmtime 34, tokenkit 2.0->3.0 chain, rusqlite 0.44, the 276-crate wave, the explicit rustls provider selection (5 TLS sites), the axum 0.8 routes, the jwt crypto provider install; 2174 tests green",
+          "timestamp": "2026-12-31T12:23:59Z",
+          "tree_id": "fffeb647c1fb0160f96ac261be49874c9e55a430",
+          "url": "https://github.com/WyattAu/aether-core/commit/d6b0b8a69cda0b395b6faa8a216c5c86f5d7d6f1"
+        },
+        "date": 1798722496359,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "registry/register/100",
+            "value": 4182419,
+            "range": "± 298226",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/1000",
+            "value": 96698390,
+            "range": "± 51414241",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/10000",
+            "value": 1043459001,
+            "range": "± 180884063",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/100",
+            "value": 25,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/1000",
+            "value": 25,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/10000",
+            "value": 25,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/100",
+            "value": 2612,
+            "range": "± 38",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/1000",
+            "value": 20935,
+            "range": "± 174",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/10000",
+            "value": 202782,
+            "range": "± 1820",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/concurrent/4_threads_1000_each",
+            "value": 366371593,
+            "range": "± 62128893",
             "unit": "ns/iter"
           }
         ]
