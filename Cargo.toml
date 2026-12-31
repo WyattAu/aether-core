@@ -17,8 +17,8 @@ tokio = { version = "1.42", features = ["rt-multi-thread", "sync", "time", "macr
 monoio = "0.2"
 
 # WASM runtime
-wasmtime = "25.0"
-wasmtime-wasi = "25.0"
+wasmtime = "34.0"
+wasmtime-wasi = "34.0"
 
 # Networking
 quinn = "0.11"

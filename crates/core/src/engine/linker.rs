@@ -9,7 +9,7 @@ use crate::wasi::{HostContext, LogLevel};
 #[cfg(feature = "wasm")]
 use wasmtime::{Linker, Store};
 #[cfg(feature = "wasm")]
-use wasmtime_wasi::WasiCtxBuilder;
+use wasmtime_wasi::p2::WasiCtxBuilder;
 #[cfg(feature = "wasm")]
 use wasmtime_wasi::preview1::{self, WasiP1Ctx};
 
@@ -267,11 +267,11 @@ impl wasmtime::ResourceLimiter for RuntimeLimiter {
 
     fn table_growing(
         &mut self,
-        current: u32,
-        desired: u32,
-        _maximum: Option<u32>,
+        current: usize,
+        desired: usize,
+        _maximum: Option<usize>,
     ) -> wasmtime::Result<bool> {
-        if desired > self.max_table_elements {
+        if desired > self.max_table_elements as usize {
             return Ok(false);
         }
         Ok(desired >= current)
