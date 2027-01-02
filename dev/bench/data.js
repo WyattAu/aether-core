@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798874123464,
+  "lastUpdate": 1798883467480,
   "repoUrl": "https://github.com/WyattAu/aether-core",
   "entries": {
     "Benchmark": [
@@ -8363,6 +8363,88 @@ window.BENCHMARK_DATA = {
             "name": "registry/concurrent/4_threads_1000_each",
             "value": 356584270,
             "range": "± 152437986",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "WyattAu",
+            "username": "WyattAu",
+            "email": "wyatt_au@protonmail.com"
+          },
+          "committer": {
+            "name": "WyattAu",
+            "username": "WyattAu",
+            "email": "wyatt_au@protonmail.com"
+          },
+          "id": "210949c3a425f1e962fb230a6d23024179607319",
+          "message": "fix(deps): wasmtime 48.0.12 - clears the wasmtime/wasmtime-wasi advisory cluster\n\nThe 48.0.12 patch release is the lowest version covering every open\nwasmtime advisory (>=48.0.12,<49.0.0 is in all patched ranges) and\nfits the repo's pinned toolchain (MSRV 1.95). Bumps wasmtime and\nwasmtime-wasi 34.0 -> 48.0.12 and updates the executor seam to the\nwasmtime-wasi 48 module paths (WasiCtxBuilder at the root, p1 for the\npreview1 linker and WasiP1Ctx).\n\ncargo audit: 0 vulnerabilities (was 17 on 49.0.7).\n\nCo-authored-by: capy-ai[bot] <230910855+capy-ai[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-02T06:04:21Z",
+          "url": "https://github.com/WyattAu/aether-core/commit/210949c3a425f1e962fb230a6d23024179607319"
+        },
+        "date": 1798883465674,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "registry/register/100",
+            "value": 3105442,
+            "range": "± 573238",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/1000",
+            "value": 39573177,
+            "range": "± 1047160",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/register/10000",
+            "value": 673027385,
+            "range": "± 231417977",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/100",
+            "value": 18,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/1000",
+            "value": 18,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/lookup/10000",
+            "value": 19,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/100",
+            "value": 2192,
+            "range": "± 24",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/1000",
+            "value": 18684,
+            "range": "± 354",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/list/10000",
+            "value": 185329,
+            "range": "± 1678",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "registry/concurrent/4_threads_1000_each",
+            "value": 402459154,
+            "range": "± 238150387",
             "unit": "ns/iter"
           }
         ]
