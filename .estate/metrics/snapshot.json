@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2027-01-01T05:02:09Z",
-    "commit": "56a3932",
+    "collected_at": "2027-01-02T05:02:22Z",
+    "commit": "b8335e7",
     "families": {
       "bench": {
         "data": {
@@ -11,7 +11,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:14Z",
         "ver": 1
       },
       "cargo": {
@@ -27,14 +27,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2027-01-01T05:01:59Z",
+        "updated_at": "2027-01-02T05:02:09Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-31T21:09:36Z",
-            "workflow": ".github/workflows/ci.yml"
+            "at": "2027-01-01T10:23:06Z",
+            "workflow": "SDK CI"
           },
           "pass_rate": 0.6,
           "repo": "WyattAu/aether-core",
@@ -46,7 +46,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2027-01-01T05:02:00Z",
+        "updated_at": "2027-01-02T05:02:10Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:13Z",
         "ver": 1
       },
       "competitors": {
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:14Z",
         "ver": 1
       },
       "docs": {
@@ -103,12 +103,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:14Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 60,
+          "commits_90d": 61,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -117,7 +117,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:14Z",
         "ver": 1
       },
       "graph": {
@@ -212,7 +212,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:14Z",
         "ver": 1
       },
       "platform": {
@@ -231,7 +231,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:13Z",
         "ver": 1
       },
       "progress": {
@@ -247,7 +247,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2027-01-01T05:02:04Z",
+        "updated_at": "2027-01-02T05:02:15Z",
         "ver": 1
       },
       "secrets": {
@@ -259,7 +259,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2027-01-01T05:02:08Z",
+        "updated_at": "2027-01-02T05:02:21Z",
         "ver": 1
       },
       "security": {
@@ -359,7 +359,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2027-01-01T05:02:02Z",
+        "updated_at": "2027-01-02T05:02:13Z",
         "ver": 1
       },
       "size": {
@@ -369,7 +369,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2027-01-01T05:02:03Z",
+        "updated_at": "2027-01-02T05:02:14Z",
         "ver": 1
       }
     },
@@ -390,6 +390,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 644.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 644.0
         }
       ],
       "ci.pass_rate.30d": [
@@ -408,6 +412,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 0.567
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 0.6
         }
       ],
       "ci.runs_completed.30d": [
@@ -425,6 +433,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 60.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 60.0
         }
       ],
@@ -444,6 +456,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 297.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 297.0
         }
       ],
       "code.lines": [
@@ -462,6 +478,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 117171.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 117176.0
         }
       ],
       "code.unsafe_blocks": [
@@ -479,6 +499,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 43.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 43.0
         }
       ],
@@ -498,6 +522,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 2863.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 2863.0
         }
       ],
       "graph.deps_direct": [
@@ -515,6 +543,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 23.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 23.0
         }
       ],
@@ -534,6 +566,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 69.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 66.0
         }
       ],
       "graph.lock_packages": [
@@ -552,6 +588,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 691.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 681.0
         }
       ],
       "progress.fixme": [
@@ -569,6 +609,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 0.0
         }
       ],
@@ -588,6 +632,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 47.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 47.0
         }
       ],
       "progress.todo": [
@@ -605,6 +653,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 0.0
         }
       ],
@@ -624,6 +676,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 45.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 17.0
         }
       ],
       "security.secrets_found": [
@@ -642,6 +698,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 4.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 4.0
         }
       ],
       "security.vulns": [
@@ -652,6 +712,10 @@
         {
           "ts": "2026-12-31T05:02:33Z",
           "value": 45.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
+          "value": 17.0
         }
       ],
       "security.warnings": [
@@ -661,6 +725,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 9.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 9.0
         }
       ],
@@ -679,6 +747,10 @@
         },
         {
           "ts": "2026-12-31T05:02:33Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2027-01-01T05:02:09Z",
           "value": 1.0
         }
       ]
@@ -830,6 +902,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2027-01-01T05:02:09Z",
+  "updated_at": "2027-01-02T05:02:22Z",
   "ver": 1
 }
