@@ -9,9 +9,9 @@ use crate::wasi::{HostContext, LogLevel};
 #[cfg(feature = "wasm")]
 use wasmtime::{Linker, Store};
 #[cfg(feature = "wasm")]
-use wasmtime_wasi::p2::WasiCtxBuilder;
+use wasmtime_wasi::WasiCtxBuilder;
 #[cfg(feature = "wasm")]
-use wasmtime_wasi::preview1::{self, WasiP1Ctx};
+use wasmtime_wasi::p1::{self, WasiP1Ctx};
 
 /// Host state for WASM instances
 #[cfg(feature = "wasm")]
@@ -82,7 +82,7 @@ impl InstanceHost {
 pub fn create_linker(engine: &wasmtime::Engine) -> Result<Linker<InstanceHost>> {
     let mut linker = Linker::new(engine);
 
-    preview1::add_to_linker_sync(&mut linker, |host: &mut InstanceHost| &mut host.wasi)
+    p1::add_to_linker_sync(&mut linker, |host: &mut InstanceHost| &mut host.wasi)
         .map_err(|e| Error::wasm(format!("Failed to add WASI to linker: {}", e)))?;
 
     add_aether_host_functions(&mut linker)?;
